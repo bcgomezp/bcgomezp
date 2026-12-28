@@ -1,6 +1,6 @@
 # Hi, I'm Bárbara 👋
 
-I'm a chemical engineer moving into Linux and cloud infrastructure,
+I'm a Chemical Engineer moving into Linux and cloud infrastructure,
 and a Computer Engineering student at UNIR, based in Bogotá, Colombia.
 
 ## What I'm working on
